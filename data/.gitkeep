@@ -1,0 +1,2 @@
+# Synthetic-only experiments: no raw market data is stored here.
+# All data is generated on-the-fly by src/dgp.py, src/korea_empirical.py, and src/us_empirical.py.
